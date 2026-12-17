@@ -22,8 +22,8 @@ Sekiziyivu Enterprises is an AI-first software company. Our platform captures ev
 ## Company
 
 - Incorporated in British Columbia, Canada (February 2022), company number BC1349138
-- Headquarters in Vancouver, with a product and field team in Kampala, Uganda
-- Founder and Director: Derrick Sekiziyivu
+- Based in British Columbia, Canada, with a product and field team in Kampala, Uganda
+- Founder, Director and Lead Developer: Derrick Sekiziyivu
 
 ## Contact
 
